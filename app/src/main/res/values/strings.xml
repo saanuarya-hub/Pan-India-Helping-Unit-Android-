@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PIHU</string>
+    <string name="brand_tagline_en">Rural Craft &amp; Organic Harvest</string>
+    <string name="brand_tagline_hi">ग्रामीण शिल्प व जैविक उपज</string>
+    <string name="cd_brand_logo">PIHU Brand Emblem</string>
+    <string name="cd_search">Search handloom, wild honey, Sohrai art</string>
+    <string name="cd_cart">Shopping Bag</string>
+    <string name="cd_wishlist">Toggle Wishlist</string>
+    <string name="cd_back">Navigate Back</string>
+</resources>

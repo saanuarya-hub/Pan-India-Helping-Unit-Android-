@@ -1,0 +1,6 @@
+{
+  "name": "PIHU",
+  "description": "Indigenous Jharkhand artisan marketplace and rural community hub connecting Self-Help Groups directly with buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
